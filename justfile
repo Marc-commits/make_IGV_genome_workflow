@@ -15,6 +15,9 @@ dry:
 ci_local:
     gh act workflow_dispatch -W .github/workflows/ci.yml
 
+# full check: all tests, then the gh act CI workflow
+ci: test ci_local
+
 pre-commit:
     pre-commit run --all-files
 

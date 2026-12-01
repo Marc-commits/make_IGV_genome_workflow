@@ -29,6 +29,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   `config/config.yaml` against `workflow/schemas/config.schema.yaml` with
   `check-jsonschema` (via `uvx`), reporting all errors at once without parsing
   the workflow.
+- `just ci`: runs `just test` followed by `just ci_local`.
 
 ## [0.3.0] - 2026-11-20
 
