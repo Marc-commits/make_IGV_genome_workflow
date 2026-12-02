@@ -15,6 +15,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   against `workflow/schemas/config.schema.yaml` at commit time.
 - Bumped pre-commit-hooks to v0.11.0: `snakedeploy-pin-conda-envs` is now
   manual-stage only (no pin drift on commits); run `just pin-env`.
+- `ci_local` passes `--rm` to `gh act` to free container cache.
 
 ### Added (Unreleased)
 

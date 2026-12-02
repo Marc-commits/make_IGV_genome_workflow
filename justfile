@@ -13,7 +13,7 @@ dry:
 
 # run .github/workflows/ci.yml locally in a container (gh act)
 ci_local:
-    gh act workflow_dispatch -W .github/workflows/ci.yml
+    gh act workflow_dispatch --rm -W .github/workflows/ci.yml
 
 # full check: all tests, then the gh act CI workflow
 ci: test ci_local
